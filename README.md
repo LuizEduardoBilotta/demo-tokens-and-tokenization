@@ -1,5 +1,5 @@
 <h1 align="center">
-    <img src="https://i.imgur.com/SDlSy0P.png" alt="Home page Costs"/>
+    <img src="https://i.imgur.com/vRijX32.jpeg" alt="Home page Costs"/>
 </h1>
 <h2 align="center">LLMs por dentro: Tokens e tokenização - o que a IA realmente lê quando você manda um texto</h2>
 <p> 
@@ -20,12 +20,12 @@
 
 <p align="center">
 
- <a href="https://github.com/LuizEduardoBilotta/demo-tokens-and-tokenization">
-    <img src="https://img.shields.io/badge/Repo-demo-tokens-and-tokenization?style=for-the-badge&logo=github" alt="Repo">
+  <a href="https://https://github.com/LuizEduardoBilotta/demo-tokens-and-tokenization">
+    <img src="https://img.shields.io/badge/Repo-demo--tokens--and--tokenization-2b82c9?style=for-the-badge&logo=github" alt="Repo">
   </a>
   <img src="https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge&logo=github" alt="License">
-  <img src="https://img.shields.io/badge/Language-Java-007396?style=for-the-badge&logo=Python" alt="Language">
-  <img src="https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=java" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3.14.4-3776AB?style=for-the-badge&logo=Python" alt="Language">
+  <img src="https://img.shields.io/badge/Pip-25.1.1-3775A9?style=for-the-badge&logo=pypi" alt="Pip">
   <img src="https://img.shields.io/badge/Status-Study-blue?style=for-the-badge" alt="Status">
 </p>
 
@@ -60,7 +60,7 @@ $env:OPENAI_API_KEY = "sua_openai_api_key_aqui"
 # Acesse o diretório do projeto:
 $ cd demo-tokens-and-tokenization
 
-# Realize o build:
+# Execute o script:
 $ python script/<nome-do-script>.py
 ```
 
